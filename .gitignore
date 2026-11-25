@@ -1,0 +1,11 @@
+shipped/
+__pycache__/
+eos/dd2_cold/tables/
+eos/dd2_cold/tables_refined/
+eos/dd2_hot/tables/
+eos/dd2_hot/hsdd2/
+eos/dd2_hot/results/*.json
+eos/apr4/tables/
+eos/dd2_hot_julia/output/
+eos/dd2_hot_julia/compare/*.json
+eos/dd2_hot_julia/compare/report_tables.md

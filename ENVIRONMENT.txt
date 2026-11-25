@@ -1,0 +1,6 @@
+python 3.11.7
+numpy 2.3.5
+scipy 1.16.3
+matplotlib 3.10.8
+h5py 3.14.0
+julia 1.12.6 (eos/dd2_hot_julia; packages pinned in its Manifest.toml)

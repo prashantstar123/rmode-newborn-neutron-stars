@@ -1,0 +1,24 @@
+name = "HotDD2EOS"
+uuid = "52423b08-7434-4708-8bfb-4ef35915ee4d"
+version = "1.0.0"
+authors = ["Opus 5.5 (Claude), 2026-11-18"]
+
+[deps]
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
+HDF5 = "f67ccb44-e63f-5c2f-98bd-6dc0ccc4ba2f"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
+Zlib_jll = "83775a58-1f1d-513f-b197-d71354ab007a"
+
+[compat]
+Dates = "1.11.0"
+ForwardDiff = "1.3.3"
+HDF5 = "0.17.4"
+JSON3 = "1.14.3"
+LinearAlgebra = "1.12.0"
+Printf = "1.11.0"
+SHA = "0.7.0"
+Zlib_jll = "1.3.1"

@@ -1,0 +1,5 @@
+numpy
+matplotlib
+# EOS codes (eos/) also need:
+scipy
+h5py

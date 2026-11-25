@@ -1,0 +1,683 @@
+{
+ "sequences": {
+  "APR4M14": {
+   "fK_Hz": 1087.38,
+   "rows": [
+    {
+     "label": "0.015",
+     "eta_unrounded": 0.015,
+     "f_spin_Hz_table": 189.86749012505905,
+     "kappa": 0.5687119292830727,
+     "E_tot": 2.2849197890508004e-06,
+     "f_GW_Hz": 271.755073632961,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.03",
+     "eta_unrounded": 0.03,
+     "f_spin_Hz_table": 268.51317958859823,
+     "kappa": 0.572323697173934,
+     "E_tot": 4.0955562139309744e-06,
+     "f_GW_Hz": 383.3499034951214,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.05",
+     "eta_unrounded": 0.05,
+     "f_spin_Hz_table": 346.6490242612808,
+     "kappa": 0.5772150718442944,
+     "E_tot": 7.312496224259492e-06,
+     "f_GW_Hz": 493.20700707883185,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.07885",
+     "eta_unrounded": 0.07885028920453327,
+     "f_spin_Hz_table": 435.318,
+     "kappa": 0.5844467655173338,
+     "E_tot": 9.727079201214667e-06,
+     "f_GW_Hz": 616.2158029285252,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.08",
+     "eta_unrounded": 0.08,
+     "f_spin_Hz_table": 438.48018613624583,
+     "kappa": 0.5847424732976296,
+     "E_tot": 1.1539833961271533e-05,
+     "f_GW_Hz": 620.5623837391782,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.11",
+     "eta_unrounded": 0.11,
+     "f_spin_Hz_table": 514.1635938559397,
+     "kappa": 0.592497917282802,
+     "E_tot": 1.4024757441650659e-05,
+     "f_GW_Hz": 723.6863292095946,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.14101",
+     "eta_unrounded": 0.14100994480346646,
+     "f_spin_Hz_table": 582.1432299999998,
+     "kappa": 0.6007868931098534,
+     "E_tot": 1.8178558537664576e-05,
+     "f_GW_Hz": 814.5424375033649,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.15",
+     "eta_unrounded": 0.15,
+     "f_spin_Hz_table": 600.4137224147146,
+     "kappa": 0.6032563189916845,
+     "E_tot": 1.9432484616369366e-05,
+     "f_GW_Hz": 838.6240727734333,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.2",
+     "eta_unrounded": 0.2,
+     "f_spin_Hz_table": 693.2980485225615,
+     "kappa": 0.6174700678751526,
+     "E_tot": 2.9385449443712964e-05,
+     "f_GW_Hz": 958.5053039661861,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.21352",
+     "eta_unrounded": 0.2135243264988814,
+     "f_spin_Hz_table": 716.3555999999999,
+     "kappa": 0.6214442384792729,
+     "E_tot": 2.6255327148949625e-05,
+     "f_GW_Hz": 987.5361396776372,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.25",
+     "eta_unrounded": 0.25,
+     "f_spin_Hz_table": 775.1307825821975,
+     "kappa": 0.632655296486621,
+     "E_tot": 5.0147976269351825e-05,
+     "f_GW_Hz": 1059.8709700939482,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.3",
+     "eta_unrounded": 0.3,
+     "f_spin_Hz_table": 849.1132292738042,
+     "kappa": 0.6491679423452981,
+     "E_tot": 5.793109260425131e-05,
+     "f_GW_Hz": 1147.0093706817615,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.35",
+     "eta_unrounded": 0.35,
+     "f_spin_Hz_table": 917.1471104185446,
+     "kappa": 0.6672792541700039,
+     "E_tot": 5.513560826952979e-05,
+     "f_GW_Hz": 1222.3009810328285,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.4",
+     "eta_unrounded": 0.4,
+     "f_spin_Hz_table": 980.4715029874066,
+     "kappa": 0.6877355893651026,
+     "E_tot": 0.0001310573662968437,
+     "f_GW_Hz": 1286.6378590120812,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.42",
+     "eta_unrounded": 0.42,
+     "f_spin_Hz_table": 1004.6843218538365,
+     "kappa": 0.6966510094962034,
+     "E_tot": 0.00020792906889821649,
+     "f_GW_Hz": 1309.4542966631893,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.44",
+     "eta_unrounded": 0.44,
+     "f_spin_Hz_table": 1028.3271877118793,
+     "kappa": 0.7063811066579033,
+     "E_tot": 0.00033030231410536773,
+     "f_GW_Hz": 1330.2634785614318,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.45",
+     "eta_unrounded": 0.45,
+     "f_spin_Hz_table": 1039.9470727838423,
+     "kappa": 0.7115515089668234,
+     "E_tot": 0.0005065600722901076,
+     "f_GW_Hz": 1339.9182366827106,
+     "real_frequency_eligible": true
+    }
+   ]
+  },
+  "APR4M16": {
+   "fK_Hz": 1178.22,
+   "rows": [
+    {
+     "label": "0.015",
+     "eta_unrounded": 0.015,
+     "f_spin_Hz_table": 204.86502681073173,
+     "kappa": 0.5476487390091072,
+     "E_tot": 2.1862728906477733e-05,
+     "f_GW_Hz": 297.5359800214993,
+     "real_frequency_eligible": false
+    },
+    {
+     "label": "0.03",
+     "eta_unrounded": 0.03,
+     "f_spin_Hz_table": 289.7228993716646,
+     "kappa": 0.5511697159271324,
+     "E_tot": 4.1602425646185696e-05,
+     "f_GW_Hz": 419.7593105990636,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.05",
+     "eta_unrounded": 0.05,
+     "f_spin_Hz_table": 374.03065476046135,
+     "kappa": 0.5559487431124129,
+     "E_tot": 4.086935994388735e-06,
+     "f_GW_Hz": 540.1194371213314,
+     "real_frequency_eligible": false
+    },
+    {
+     "label": "0.06773",
+     "eta_unrounded": 0.0677280949093306,
+     "f_spin_Hz_table": 435.318,
+     "kappa": 0.5602715641251975,
+     "E_tot": 1.320929821698564e-05,
+     "f_GW_Hz": 626.7397032481473,
+     "real_frequency_eligible": false
+    },
+    {
+     "label": "0.08",
+     "eta_unrounded": 0.08,
+     "f_spin_Hz_table": 473.11551350686346,
+     "kappa": 0.5633127511140396,
+     "E_tot": 0.0001500283946227393,
+     "f_GW_Hz": 679.719025505444,
+     "real_frequency_eligible": false
+    },
+    {
+     "label": "0.11",
+     "eta_unrounded": 0.11,
+     "f_spin_Hz_table": 554.7771151923868,
+     "kappa": 0.5709303192279338,
+     "E_tot": 1.0675895440411603e-05,
+     "f_GW_Hz": 792.815154907632,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.12112",
+     "eta_unrounded": 0.12111984649841431,
+     "f_spin_Hz_table": 582.1432299999999,
+     "kappa": 0.5738106672240104,
+     "E_tot": 9.83616894962697e-06,
+     "f_GW_Hz": 830.2464647737593,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.15",
+     "eta_unrounded": 0.15,
+     "f_spin_Hz_table": 647.840097633373,
+     "kappa": 0.5815204430259541,
+     "E_tot": 1.4783779643730557e-05,
+     "f_GW_Hz": 918.9479346810098,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.18341",
+     "eta_unrounded": 0.1834057426606839,
+     "f_spin_Hz_table": 716.3555999999999,
+     "kappa": 0.5907932041945436,
+     "E_tot": 1.3601654809680674e-05,
+     "f_GW_Hz": 1009.493179733295,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.2",
+     "eta_unrounded": 0.2,
+     "f_spin_Hz_table": 748.0613095209227,
+     "kappa": 0.5955824883354267,
+     "E_tot": 2.22733144538965e-05,
+     "f_GW_Hz": 1050.5904028899165,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.25",
+     "eta_unrounded": 0.25,
+     "f_spin_Hz_table": 836.357969713147,
+     "kappa": 0.6107247250501295,
+     "E_tot": 3.7509447608854586e-05,
+     "f_GW_Hz": 1161.9314483297478,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.3",
+     "eta_unrounded": 0.3,
+     "f_spin_Hz_table": 916.1842523222263,
+     "kappa": 0.6273189620343231,
+     "E_tot": 5.9595852077905725e-05,
+     "f_GW_Hz": 1257.628750445481,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.35",
+     "eta_unrounded": 0.35,
+     "f_spin_Hz_table": 989.5920952108379,
+     "kappa": 0.6457150266000018,
+     "E_tot": 3.730544018853976e-05,
+     "f_GW_Hz": 1340.189704339458,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.4",
+     "eta_unrounded": 0.4,
+     "f_spin_Hz_table": 1057.9184494110668,
+     "kappa": 0.6667505511909166,
+     "E_tot": 0.0003809589994489929,
+     "f_GW_Hz": 1410.469189562265,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.42",
+     "eta_unrounded": 0.42,
+     "f_spin_Hz_table": 1084.043826551552,
+     "kappa": 0.6760978289133013,
+     "E_tot": 0.00032400432716592355,
+     "f_GW_Hz": 1435.1679755247324,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.44",
+     "eta_unrounded": 0.44,
+     "f_spin_Hz_table": 1109.5542303847735,
+     "kappa": 0.6864311959890324,
+     "E_tot": 0.00043931562473307584,
+     "f_GW_Hz": 1457.4758233918367,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.45",
+     "eta_unrounded": 0.45,
+     "f_spin_Hz_table": 1122.091964281384,
+     "kappa": 0.6918615820272003,
+     "E_tot": 0.00043247978967555475,
+     "f_GW_Hz": 1467.851606975041,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.46",
+     "eta_unrounded": 0.46,
+     "f_spin_Hz_table": 1134.4911469222502,
+     "kappa": 0.6975089403283727,
+     "E_tot": 0.00047229626784194153,
+     "f_GW_Hz": 1477.6645761428415,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.47",
+     "eta_unrounded": 0.47,
+     "f_spin_Hz_table": 1146.7562725292025,
+     "kappa": 0.703716166223423,
+     "E_tot": 0.0007284121494048845,
+     "f_GW_Hz": 1486.5216173614917,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.48",
+     "eta_unrounded": 0.48,
+     "f_spin_Hz_table": 1158.8915974866584,
+     "kappa": 0.710121251015922,
+     "E_tot": 0.0005743565051913313,
+     "f_GW_Hz": 1494.8296439742505,
+     "real_frequency_eligible": true
+    }
+   ]
+  },
+  "APR4M18": {
+   "fK_Hz": 1274.29,
+   "rows": [
+    {
+     "label": "0.015",
+     "eta_unrounded": 0.015,
+     "f_spin_Hz_table": 221.32784867992126,
+     "kappa": 0.5217904680636961,
+     "E_tot": 4.142143457180326e-05,
+     "f_GW_Hz": 327.16893560161554,
+     "real_frequency_eligible": false
+    },
+    {
+     "label": "0.03",
+     "eta_unrounded": 0.03,
+     "f_spin_Hz_table": 313.00484533400476,
+     "kappa": 0.5251720427408626,
+     "E_tot": 4.331247682689764e-05,
+     "f_GW_Hz": 461.6282966561625,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.05",
+     "eta_unrounded": 0.05,
+     "f_spin_Hz_table": 404.08751775360963,
+     "kappa": 0.5297824669081385,
+     "E_tot": 2.65046557007524e-05,
+     "f_GW_Hz": 594.0965535049259,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.05803",
+     "eta_unrounded": 0.058027302770840145,
+     "f_spin_Hz_table": 435.318,
+     "kappa": 0.531660549849769,
+     "E_tot": 2.3212817184045903e-05,
+     "f_GW_Hz": 639.1945927604983,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.08",
+     "eta_unrounded": 0.08,
+     "f_spin_Hz_table": 511.1347720580533,
+     "kappa": 0.5368991491785405,
+     "E_tot": 4.0594993902958576e-05,
+     "f_GW_Hz": 747.8417198825705,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.10377",
+     "eta_unrounded": 0.10377167722981262,
+     "f_spin_Hz_table": 582.1432299999999,
+     "kappa": 0.5427347249699018,
+     "E_tot": 2.3235666409369125e-05,
+     "f_GW_Hz": 848.3371141728596,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.11",
+     "eta_unrounded": 0.11,
+     "f_spin_Hz_table": 599.3586475637122,
+     "kappa": 0.5442912450244519,
+     "E_tot": 2.1057878651994718e-05,
+     "f_GW_Hz": 872.4916306287998,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.15",
+     "eta_unrounded": 0.15,
+     "f_spin_Hz_table": 699.9001114536427,
+     "kappa": 0.5546253950161671,
+     "E_tot": 2.4573534852954488e-05,
+     "f_GW_Hz": 1011.6178471204495,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.15714",
+     "eta_unrounded": 0.15713627518284326,
+     "f_spin_Hz_table": 716.3555999999999,
+     "kappa": 0.5565425709564629,
+     "E_tot": 9.579402911960476e-06,
+     "f_GW_Hz": 1034.0288126569403,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.2",
+     "eta_unrounded": 0.2,
+     "f_spin_Hz_table": 808.1750355072193,
+     "kappa": 0.5684378773428315,
+     "E_tot": 2.8860834421435262e-05,
+     "f_GW_Hz": 1156.9527693092473,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.25",
+     "eta_unrounded": 0.25,
+     "f_spin_Hz_table": 903.5671585562243,
+     "kappa": 0.5834774334293158,
+     "E_tot": 3.6612457673092046e-05,
+     "f_GW_Hz": 1279.9232705070433,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.3",
+     "eta_unrounded": 0.3,
+     "f_spin_Hz_table": 989.8082299241821,
+     "kappa": 0.6000700993464856,
+     "E_tot": 7.144619531132474e-05,
+     "f_GW_Hz": 1385.6621369837912,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.35",
+     "eta_unrounded": 0.35,
+     "f_spin_Hz_table": 1069.1150798814485,
+     "kappa": 0.6187714504701445,
+     "E_tot": 0.0001458024531769686,
+     "f_GW_Hz": 1476.6922710651488,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.4",
+     "eta_unrounded": 0.4,
+     "f_spin_Hz_table": 1142.932095985667,
+     "kappa": 0.6404935972182347,
+     "E_tot": 8.21163667761598e-05,
+     "f_GW_Hz": 1553.8235024372975,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.44",
+     "eta_unrounded": 0.44,
+     "f_spin_Hz_table": 1198.7172951274244,
+     "kappa": 0.6612899897688523,
+     "E_tot": 0.0002952189016121231,
+     "f_GW_Hz": 1604.7348424242882,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.45",
+     "eta_unrounded": 0.45,
+     "f_spin_Hz_table": 1212.262553260829,
+     "kappa": 0.6671831027282031,
+     "E_tot": 0.00037858626711847056,
+     "f_GW_Hz": 1615.7240149158845,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.46",
+     "eta_unrounded": 0.46,
+     "f_spin_Hz_table": 1225.6581262486366,
+     "kappa": 0.6735098569139913,
+     "E_tot": 0.0003639987925158407,
+     "f_GW_Hz": 1625.823423262083,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.47",
+     "eta_unrounded": 0.47,
+     "f_spin_Hz_table": 1238.9088694654556,
+     "kappa": 0.6801893776888547,
+     "E_tot": 0.0005003925214733762,
+     "f_GW_Hz": 1635.1250859960003,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.48",
+     "eta_unrounded": 0.48,
+     "f_spin_Hz_table": 1252.019381336019,
+     "kappa": 0.6875237430144034,
+     "E_tot": 0.0004191862140877653,
+     "f_GW_Hz": 1643.2457112893205,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.49",
+     "eta_unrounded": 0.49,
+     "f_spin_Hz_table": 1264.9940219787138,
+     "kappa": 0.6955521284012135,
+     "E_tot": 0.0005392429885741068,
+     "f_GW_Hz": 1650.118759555322,
+     "real_frequency_eligible": true
+    }
+   ]
+  },
+  "APR4M20": {
+   "fK_Hz": 1382.5,
+   "rows": [
+    {
+     "label": "0.015",
+     "eta_unrounded": 0.015,
+     "f_spin_Hz_table": 242.05333373572753,
+     "kappa": 0.4866070051761738,
+     "E_tot": 7.871317495636204e-05,
+     "f_GW_Hz": 366.3218196494038,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.03",
+     "eta_unrounded": 0.03,
+     "f_spin_Hz_table": 342.315107386687,
+     "kappa": 0.48984535717568084,
+     "E_tot": 4.8534094928928216e-05,
+     "f_GW_Hz": 516.9487487289107,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.04852",
+     "eta_unrounded": 0.04851570789681336,
+     "f_spin_Hz_table": 435.318,
+     "kappa": 0.4939659930610487,
+     "E_tot": 6.140129982690631e-05,
+     "f_GW_Hz": 655.6037118326503,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.05",
+     "eta_unrounded": 0.05,
+     "f_spin_Hz_table": 441.926903354614,
+     "kappa": 0.4942969384201678,
+     "E_tot": 5.6013877517494196e-05,
+     "f_GW_Hz": 665.4106913755369,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.08",
+     "eta_unrounded": 0.08,
+     "f_spin_Hz_table": 558.9982295622746,
+     "kappa": 0.5011966334123386,
+     "E_tot": 5.932313798421125e-05,
+     "f_GW_Hz": 837.8284283844795,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.08676",
+     "eta_unrounded": 0.08676185416245041,
+     "f_spin_Hz_table": 582.1432299999999,
+     "kappa": 0.5027915635695915,
+     "E_tot": 4.7574450911094435e-05,
+     "f_GW_Hz": 871.5897551668475,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.11",
+     "eta_unrounded": 0.11,
+     "f_spin_Hz_table": 655.4835264130719,
+     "kappa": 0.5084074619333764,
+     "E_tot": 3.308245724089018e-05,
+     "f_GW_Hz": 977.7143368233345,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.13138",
+     "eta_unrounded": 0.13137914848241236,
+     "f_spin_Hz_table": 716.3555999999999,
+     "kappa": 0.5137683770367907,
+     "E_tot": 4.540906707189697e-05,
+     "f_GW_Hz": 1064.6703460067833,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.15",
+     "eta_unrounded": 0.15,
+     "f_spin_Hz_table": 765.4398498417722,
+     "kappa": 0.5185862409408696,
+     "E_tot": 7.205519741807883e-05,
+     "f_GW_Hz": 1133.9331252877562,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.2",
+     "eta_unrounded": 0.2,
+     "f_spin_Hz_table": 883.853806709228,
+     "kappa": 0.5323458717945806,
+     "E_tot": 9.187313775562342e-05,
+     "f_GW_Hz": 1297.1916881468733,
+     "real_frequency_eligible": true
+    },
+    {
+     "label": "0.25",
+     "eta_unrounded": 0.25,
+     "f_spin_Hz_table": 988.1785969868968,
+     "kappa": 0.5475518090127589,
+     "E_tot": 0.00010639738412659684,
+     "f_GW_Hz": 1435.2782155659281,
+     "real_frequency_eligible": true
+    }
+   ]
+  }
+ },
+ "exclusion_ledger": [
+  {
+   "sequence": "APR4M16",
+   "label": "0.015",
+   "excluded_from": "real frequency and growth"
+  },
+  {
+   "sequence": "APR4M16",
+   "label": "0.03",
+   "excluded_from": "growth only"
+  },
+  {
+   "sequence": "APR4M16",
+   "label": "0.05",
+   "excluded_from": "real frequency and growth"
+  },
+  {
+   "sequence": "APR4M16",
+   "label": "0.06773",
+   "excluded_from": "real frequency and growth"
+  },
+  {
+   "sequence": "APR4M16",
+   "label": "0.08",
+   "excluded_from": "real frequency and growth"
+  },
+  {
+   "sequence": "APR4M16",
+   "label": "0.15",
+   "excluded_from": "growth only"
+  },
+  {
+   "sequence": "APR4M18",
+   "label": "0.015",
+   "excluded_from": "real frequency and growth"
+  },
+  {
+   "sequence": "APR4M18",
+   "label": "0.35",
+   "excluded_from": "growth only"
+  },
+  {
+   "sequence": "APR4M20",
+   "label": "0.015",
+   "excluded_from": "growth only"
+  }
+ ]
+}

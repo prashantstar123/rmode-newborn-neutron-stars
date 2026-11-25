@@ -1,0 +1,202 @@
+{
+ "M1p4": {
+  "kappa0": 0.5756998,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.2454548",
+  "kappa2_err": 5.374e-06,
+  "kappa2_stored": 0.2454548,
+  "record": "slow-rotation final table (RMF-NL); kappa2 uncertainty = radial 4.185e-6 + angular 1.189e-6 truncation"
+ },
+ "M1p6": {
+  "kappa0": 0.5569491,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.2388991",
+  "kappa2_err": 3.2e-05,
+  "kappa2_stored": 0.2388991,
+  "record": "slow-rotation final table (RMF-NL)"
+ },
+ "M1p8": {
+  "kappa0": 0.532646,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.23061",
+  "kappa2_err": 1.5e-05,
+  "kappa2_stored": 0.23061,
+  "record": "slow-rotation final table (RMF-NL)"
+ },
+ "M2p0": {
+  "kappa0": 0.48738,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.28880",
+  "kappa2_err": 3e-05,
+  "kappa2_stored": 0.2888,
+  "record": "slow-rotation final table (RMF-NL)"
+ },
+ "DD2N": {
+  "kappa0": 0.5527758,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.243871",
+  "kappa2_err": 1e-05,
+  "kappa2_stored": 0.243871,
+  "record": "slow-rotation readout (stored to 6 decimals)"
+ },
+ "DD2NYRL": {
+  "kappa0": 0.5498169,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.242757",
+  "kappa2_err": 7e-05,
+  "kappa2_stored": 0.242757,
+  "record": "slow-rotation readout (stored to 6 decimals)"
+ },
+ "DD2NYDRL": {
+  "kappa0": 0.5344497,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.22774451608630789",
+  "kappa2_err": 0.00012,
+  "kappa2_stored": 0.227745,
+  "record": "slow-rotation readout (unrounded)"
+ },
+ "DD2N14": {
+  "kappa0": 0.584219440213462,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.25460541060466546",
+  "kappa2_err": 7e-06,
+  "kappa2_stored": 0.25460541060466546,
+  "record": "slow-rotation readout (unrounded)"
+ },
+ "DD2N16": {
+  "kappa0": 0.5695080117132919,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.250713632383488",
+  "kappa2_err": 8.3e-06,
+  "kappa2_stored": 0.250713632383488,
+  "record": "slow-rotation readout (unrounded)"
+ },
+ "DD2N20": {
+  "kappa0": 0.5330135315746797,
+  "kappa0_err": 5e-06,
+  "kappa2": "0.23496840648447798",
+  "kappa2_err": 2.9e-05,
+  "kappa2_stored": 0.23496840648447798,
+  "record": "slow-rotation readout (unrounded)"
+ },
+ "APR4M14": {
+  "kappa0": 0.565150485,
+  "kappa0_err": 2.2e-07,
+  "kappa2": "0.2358525",
+  "kappa2_err": 5.4e-06,
+  "kappa2_stored": 0.2358525,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "APR4M16": {
+  "kappa0": 0.544180269,
+  "kappa0_err": 1e-05,
+  "kappa2": "0.2295479",
+  "kappa2_err": 0.00026,
+  "kappa2_stored": 0.2295479,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "APR4M18": {
+  "kappa0": 0.518459925,
+  "kappa0_err": 0.00015,
+  "kappa2": "0.2202809",
+  "kappa2_err": 0.045,
+  "kappa2_stored": 0.2202809,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS1": {
+  "kappa0": 0.550794512,
+  "kappa0_err": 2.6e-06,
+  "kappa2": "0.1678240",
+  "kappa2_err": 5.1e-05,
+  "kappa2_stored": 0.167824,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS2": {
+  "kappa0": 0.560250957,
+  "kappa0_err": 3.3e-06,
+  "kappa2": "0.1897964",
+  "kappa2_err": 5.3e-06,
+  "kappa2_stored": 0.1897964,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS3": {
+  "kappa0": 0.561662171,
+  "kappa0_err": 1.9e-06,
+  "kappa2": "0.2014521",
+  "kappa2_err": 4.4e-05,
+  "kappa2_stored": 0.2014521,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS1M14": {
+  "kappa0": 0.587379638,
+  "kappa0_err": 4.7e-07,
+  "kappa2": "0.1481832",
+  "kappa2_err": 4.7e-06,
+  "kappa2_stored": 0.1481832,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS2M14": {
+  "kappa0": 0.594127702,
+  "kappa0_err": 5.8e-07,
+  "kappa2": "0.1776484",
+  "kappa2_err": 3e-05,
+  "kappa2_stored": 0.1776484,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS3M14": {
+  "kappa0": 0.595108244,
+  "kappa0_err": 8.1e-08,
+  "kappa2": "0.1947380",
+  "kappa2_err": 3.9e-06,
+  "kappa2_stored": 0.194738,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS1M16": {
+  "kappa0": 0.570313773,
+  "kappa0_err": 1.9e-06,
+  "kappa2": "0.1600277",
+  "kappa2_err": 2.4e-05,
+  "kappa2_stored": 0.1600277,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS2M16": {
+  "kappa0": 0.578410779,
+  "kappa0_err": 4.9e-07,
+  "kappa2": "0.1856536",
+  "kappa2_err": 2.9e-05,
+  "kappa2_stored": 0.1856536,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS3M16": {
+  "kappa0": 0.579573311,
+  "kappa0_err": 3.4e-07,
+  "kappa2": "0.1998038647118207",
+  "kappa2_err": 8.9e-07,
+  "kappa2_stored": 0.1998039,
+  "record": "slow-rotation readout (unrounded)"
+ },
+ "HOTS1M20": {
+  "kappa0": 0.527005008,
+  "kappa0_err": 4.2e-05,
+  "kappa2": "0.1727792",
+  "kappa2_err": 0.0059,
+  "kappa2_stored": 0.1727792,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS2M20": {
+  "kappa0": 0.538210107,
+  "kappa0_err": 4.6e-06,
+  "kappa2": "0.1912326",
+  "kappa2_err": 0.00013,
+  "kappa2_stored": 0.1912326,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ },
+ "HOTS3M20": {
+  "kappa0": 0.540037154,
+  "kappa0_err": 7.1e-06,
+  "kappa2": "0.2006267",
+  "kappa2_err": 0.00061,
+  "kappa2_stored": 0.2006267,
+  "record": "slow-rotation readout (stored to 7 decimals)"
+ }
+}
