@@ -10,10 +10,6 @@ authors:
     given-names: Prashant
     orcid: "https://orcid.org/0000-0003-4189-6176"
     affiliation: "Department of Physics, Yonsei University"
-  - family-names: Jones
-    given-names: D. I.
-    orcid: "https://orcid.org/0000-0002-0117-7567"
-    affiliation: "Mathematical Sciences and STAG Research Centre, University of Southampton"
   - family-names: Lim
     given-names: Yeunhwan
     orcid: "https://orcid.org/0000-0001-9252-823X"
@@ -25,7 +21,5 @@ preferred-citation:
   authors:
     - family-names: Thakur
       given-names: Prashant
-    - family-names: Jones
-      given-names: D. I.
     - family-names: Lim
       given-names: Yeunhwan

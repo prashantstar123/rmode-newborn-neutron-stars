@@ -2,7 +2,7 @@
 
 Data, equation-of-state codes and a one-command reproduction of Figures 1-3 and Tables 1-2 of the paper
 
-> P. Thakur, D. I. Jones and Y. Lim, *R-mode Frequencies and Growth Times of Rapidly Rotating Cold and Hot Newborn Neutron
+> P. Thakur and Y. Lim, *R-mode Frequencies and Growth Times of Rapidly Rotating Cold and Hot Newborn Neutron
 > Stars in Full General Relativity* (2026).
 
 ## One command
