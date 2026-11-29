@@ -46,9 +46,33 @@ The mode frequencies and growth times enter as data: the repository contains no 
 | `HOTS1`, `HOTS2`, `HOTS3` | hot newborn DD2 stars S1, S2, S3 with the baryon mass of the cold 1.8 Msun DD2 star |
 | `HOTS1M14` ... `HOTS3M20` | the same stages at the baryon masses of the cold 1.4, 1.6 and 2.0 Msun DD2 stars |
 
-Stages: S1 with entropy per baryon s = 1 k_B and lepton fraction Y_L = 0.4, S2 with s = 2 k_B and Y_L = 0.2 (neutrinos
-trapped), S3 with s = 2 k_B after the neutrinos have escaped. Tables 1-2 label a hot star by its stage and, in parentheses,
-its mass after cooling.
+The hot stars follow three stages of proto-neutron-star evolution (Pons et al. 1999). S1 has entropy per baryon s = 1 k_B and
+lepton fraction Y_L = 0.4, and S2 has s = 2 k_B and Y_L = 0.2. S3 has s = 2 k_B after the neutrinos have escaped (Malfatti et
+al. 2019, Raduta et al. 2020). Each hot star has the baryon mass of the cold DD2 star into which it cools. Tables 1-2 label a
+hot star by its stage and, in parentheses, its mass after cooling.
+
+## Hot equation of state
+
+We built the hot equation of state for this paper. Its main points:
+
+* **DD2 throughout the star.** The core is nucleonic DD2 at finite temperature, with the couplings and masses of Typel et al.
+  (2010) that we use for the cold DD2 stars. The saturation density is 0.149065 fm^-3 and the sigma-meson mass is
+  546.212459 MeV.
+* **A hot envelope, no cold crust.** Below 0.22 fm^-3 in S1 and S2 and 0.20 fm^-3 in S3, the nucleons and nuclei come from the
+  HS(DD2) supernova table (Hempel & Schaffner-Bielich 2010), built on the same DD2 interaction. The entropy per baryon is the
+  same throughout each star.
+* **Muons and muon neutrinos.** Electrons and muons with their antiparticles are present in every stage. In S1 and S2, electron
+  and muon neutrinos are trapped with their antineutrinos. Y_L counts electrons and electron neutrinos, and the net muon-lepton
+  number is zero, so the muons are balanced by muon antineutrinos.
+* **Photons** are included in every stage, in the core and in the envelope.
+* **Checked against HS(DD2) and a second code.** In uniform matter at 0.10-0.83 fm^-3, 5-51 MeV and electron fractions of
+  0.1-0.3, our model agrees with HS(DD2) to 7.0e-5 in pressure and 5.4e-5 in entropy. A second implementation in Julia
+  (`eos/dd2_hot_julia/`) reproduces every hot-star table to 1.2e-11 in pressure.
+* **Public and rebuildable.** `eos/` holds every code that built the tables, with their sha256. `eos/rebuild_all.sh` rebuilds
+  the DD2 and APR4 tables, identical to the published ones in every array.
+* **Full-GR r-modes of hot, rapidly rotating stars.** With these tables, the paper computes r-mode frequencies and growth times
+  in full general relativity, from slow rotation to near mass shedding. To our knowledge, these are the first such results for
+  hot newborn stars.
 
 ## Where each item comes from
 
