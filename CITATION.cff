@@ -23,3 +23,8 @@ preferred-citation:
       given-names: Prashant
     - family-names: Lim
       given-names: Yeunhwan
+  url: "https://arxiv.org/abs/2612.04092"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.04092"
+      description: "arXiv e-print"

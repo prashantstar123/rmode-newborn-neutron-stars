@@ -3,7 +3,7 @@
 Data, equation-of-state codes and a one-command reproduction of Figures 1-3 and Tables 1-2 of the paper
 
 > P. Thakur and Y. Lim, *R-mode Frequencies and Growth Times of Rapidly Rotating Cold and Hot Newborn Neutron
-> Stars in Full General Relativity* (2026).
+> Stars in Full General Relativity*, [arXiv:2612.04092](https://arxiv.org/abs/2612.04092) (2026).
 
 ## One command
 
@@ -109,7 +109,7 @@ Each family of sequences has two files: `cold_rmfnl_dd2_18` (RMF-NL and the thre
   `eos_table` (file name in `eos/paper_tables/` and its sha256).
 * `sequences.<name>.conventions.rest_mass.nodes[]` and `.energy_density.nodes[]`: growth nodes with `label`, `nu_Hz`, `F`
   (tau_GW / tau_LOM98 with the rest-mass density rho = m_u n or with eps / c^2 in the LOM98 integral), `Eim_tot` (relative
-  uncertainty e of Im kappa; the interval of F is [F/(1+e), F/(1-e)]) and `D_crit_s_inv` (= 1 / tau_GW). The LOM98 growth time
+  uncertainty e of Im kappa; F lies between F/(1+e) and F/(1-e)) and `D_crit_s_inv` (= 1 / tau_GW). The LOM98 growth time
   is tau_GW / F.
 * `sequences.<name>.excluded_inside_range[]`: spins inside the plotted range without a growth node.
 
