@@ -128,6 +128,9 @@ uncertainty as described in Appendix A.3.
 DD2 tables, and the eight EOS tables used for the stars of the paper. `eos/rebuild_all.sh` rebuilds the tables and compares
 them with `eos/paper_tables/`. See `eos/README.md`.
 
+`eos/hot_rmfnl_apr4/` adds finite-temperature versions of the RMF-NL and APR4 models, built and checked like the hot DD2
+tables (stages S1, S2, S3, with and without the hot envelope). They are not used in the paper. See `eos/hot_rmfnl_apr4/README.md`.
+
 ## Contents
 
 ```

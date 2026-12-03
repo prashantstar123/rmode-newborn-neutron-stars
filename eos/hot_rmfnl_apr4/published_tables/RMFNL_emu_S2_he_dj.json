@@ -1,0 +1,61 @@
+{
+ "name": "RMFNL_emu_S2_he_dj",
+ "version": "2-hot-envelope",
+ "model": "RMF-NL(THETA8_FID)",
+ "snapshot": {
+  "sname": "S2",
+  "mode": "trapped",
+  "s": 2.0,
+  "YLe": 0.2,
+  "YLmu": 0.0
+ },
+ "envelope": {
+  "source": "HS(DD2) hadrons + nuclei with our leptons and photons, rows of inputs/DD2_N_emu_S2_he.json (unscaled)",
+  "source_sha256": "63922700ba47cfa84660d99c9acb9b96fef9e7f0f9f8bbf8719b2d5d9015cfe1",
+  "hsdd2_h5_bz2_sha256": "b069b92ccbfb7d1bafc209055df56a1e30fb5eb1e8af1d18e4d042a9ffaf5203",
+  "nature": "common prescribed hot envelope below 0.005728 fm^-3 (in place of the crust of Baym et al. of the cold tables); first-law bridge to the core at 0.04 fm^-3"
+ },
+ "core_source": "hot_rmfnl_apr4/tables/RMFNL_emu_S2.npz",
+ "core_sha256": "cbd0b59f96101f4c5981124fbfcd60d3434063397bc1b16363bf5a714c519462",
+ "checks": {
+  "envelope_rows": 146,
+  "n_a": 0.005693309003950811,
+  "last_nuclei_node_nB_in_HSDD2": 0.15755232664999275,
+  "n_b": 0.04,
+  "bridge_rows": 2048,
+  "bridge": {
+   "form": "cubic Hermite eps(nB), end slopes (eps + P)/nB",
+   "eps_increasing": true,
+   "P_increasing": true,
+   "min_cs2": 0.0011259550994088556,
+   "max_cs2": 0.012180530463180943,
+   "causal": true
+  },
+  "model_vs_HSDD2_envelope_at_n_b": {
+   "P_core_over_P_env": 0.926573998054086,
+   "h_core_over_h_env": 0.9996882045934051,
+   "note": "HS(DD2) at 0.04 has nuclei"
+  },
+  "gamma_at_bridge_ends": {
+   "n_a": {
+    "below": 1.3433150164923875,
+    "above": 1.1638388197351057
+   },
+   "n_b": {
+    "below": 0.1330977029694327,
+    "above": 1.5289633677707402
+   }
+  },
+  "increasing": true,
+  "max_cs2_below_core_acausal_onset": 0.552406143937898,
+  "acausal_from_nB": null,
+  "max_first_law_violation_envelope_interior": 2.001650565519597e-05,
+  "dummy_join_nB": 0.1195149676393078
+ },
+ "seconds": 0.0035533905029296875,
+ "built_utc": "2026-12-03T06:52:42+00:00",
+ "sources": {
+  "build_hot_env_nl_apr.py": "e276af2f5f442fd90ca24a6adc9bbbf04fa12f4f848faededacb95e8a8f504d4"
+ },
+ "sha256": "767f8a6d45c915971daf41ae948068ee4d3e3f13b48b7648c893ec10c2b9e7ad"
+}

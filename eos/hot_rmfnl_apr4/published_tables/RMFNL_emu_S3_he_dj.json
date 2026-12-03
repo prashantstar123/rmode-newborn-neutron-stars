@@ -1,0 +1,59 @@
+{
+ "name": "RMFNL_emu_S3_he_dj",
+ "version": "2-hot-envelope",
+ "model": "RMF-NL(THETA8_FID)",
+ "snapshot": {
+  "sname": "S3",
+  "mode": "free",
+  "s": 2.0
+ },
+ "envelope": {
+  "source": "HS(DD2) hadrons + nuclei with our leptons and photons, rows of inputs/DD2_N_emu_S3_he.json (unscaled)",
+  "source_sha256": "b30640f4c85836960cc4b839300301e7fcf4b6b03639a62dcaa0fb1c5647e513",
+  "hsdd2_h5_bz2_sha256": "b069b92ccbfb7d1bafc209055df56a1e30fb5eb1e8af1d18e4d042a9ffaf5203",
+  "nature": "common prescribed hot envelope below 0.005728 fm^-3 (in place of the crust of Baym et al. of the cold tables); first-law bridge to the core at 0.04 fm^-3"
+ },
+ "core_source": "hot_rmfnl_apr4/tables/RMFNL_emu_S3.npz",
+ "core_sha256": "571faffca4dbb96822c028e532557e9593c537487b9cc2dc0ac5614fd0a7c924",
+ "checks": {
+  "envelope_rows": 146,
+  "n_a": 0.005693309003950811,
+  "last_nuclei_node_nB_in_HSDD2": 0.1371952214213416,
+  "n_b": 0.04,
+  "bridge_rows": 2048,
+  "bridge": {
+   "form": "cubic Hermite eps(nB), end slopes (eps + P)/nB",
+   "eps_increasing": true,
+   "P_increasing": true,
+   "min_cs2": 0.0038419244477846935,
+   "max_cs2": 0.014362536106204976,
+   "causal": true
+  },
+  "model_vs_HSDD2_envelope_at_n_b": {
+   "P_core_over_P_env": 0.9623833390335008,
+   "h_core_over_h_env": 0.999482597085751,
+   "note": "HS(DD2) at 0.04 has nuclei"
+  },
+  "gamma_at_bridge_ends": {
+   "n_a": {
+    "below": 1.4315282701249203,
+    "above": 1.2088374658946832
+   },
+   "n_b": {
+    "below": 1.478819179229601,
+    "above": 1.6162325652729954
+   }
+  },
+  "increasing": true,
+  "max_cs2_below_core_acausal_onset": 0.5529205737795866,
+  "acausal_from_nB": null,
+  "max_first_law_violation_envelope_interior": 3.4872953815767715e-05,
+  "dummy_join_nB": 0.1195149676393078
+ },
+ "seconds": 0.003521442413330078,
+ "built_utc": "2026-12-03T06:52:42+00:00",
+ "sources": {
+  "build_hot_env_nl_apr.py": "e276af2f5f442fd90ca24a6adc9bbbf04fa12f4f848faededacb95e8a8f504d4"
+ },
+ "sha256": "7765accc8f8575da940b4badf4d3910895090cf8f787ca2ae3f3fef3556e8c36"
+}

@@ -1,0 +1,42 @@
+{
+ "url": "https://compose.obspm.fr/download//3D/Hempel_SchaffnerBielich/hs_fsg_compose/with_electrons/eos.zip",
+ "bytes": 125609435,
+ "sha256": "b09206a806522f7ed0aecd8130f75b984def83b51a6da83b3ff96c4c349402da",
+ "seconds": 1245.8,
+ "members": {
+  "eos.compo": {
+   "rows": 1584360,
+   "selected": 200
+  },
+  "eos.thermo": {
+   "rows": 1584360,
+   "selected": 200
+  }
+ },
+ "nodes": {
+  "i_T": [
+   43,
+   51,
+   59,
+   63,
+   68
+  ],
+  "i_nb": [
+   276,
+   280,
+   284,
+   288,
+   291,
+   295,
+   299,
+   301
+  ],
+  "i_yq": [
+   10,
+   20,
+   30,
+   40,
+   50
+  ]
+ }
+}

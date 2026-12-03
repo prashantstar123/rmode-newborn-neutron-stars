@@ -28,6 +28,7 @@ n_B <= 0.005728 fm^-3 (BPS) are the crust of every table.
 | `dd2_hot/` | `hot_ddrmf.py` (finite temperature: Fermi-Dirac baryons and leptons with antiparticles, trapped nu_e and nu_mu, photons), `build_hot.py` (isentropic core tables of S1, S2, S3), `make_dummyjoin_hot.py`, `build_hot_env.py` (envelope from the hadronic part of HS(DD2)), `compare_hsdd2_h5.py` (our hot matter against HS(DD2) at 48 points, Appendix A.6), `get_hsdd2.sh` (download of HS(DD2) with sha256 check) | `DD2_N_emu_S1_he_dj`, `_S2_`, `_S3_` |
 | `apr4/` | `build_apr4_table.py` | `APR4_PP` |
 | `dd2_hot_julia/` | an independent Julia implementation of the cold and hot nucleonic DD2 tables (`README.md`, `COMPARISON_REPORT.md`) | the same tables, as text |
+| `hot_rmfnl_apr4/` | `hot_rmfnl.py` (RMF-NL at finite temperature), `hot_apr.py` (APR4 at finite temperature, both phases), `build_hot_nl_apr.py`, `build_hot_env_nl_apr.py`, the checks and their results (`README.md` there) | `RMFNL_emu_S1` ... `APR4_emu_S3`, with and without the hot envelope; not used in the paper |
 
 Python 3.10 or later with numpy, scipy and h5py (`ENVIRONMENT.txt` in the top folder).
 
@@ -41,6 +42,9 @@ The script builds the cold DD2, APR4 and hot tables in `dd2_cold/`, `apr4/` and 
 compares every array with `paper_tables/`. On 2026-11-25 a fresh copy of this folder rebuilt all seven tables in two minutes on
 one core, identical to `paper_tables/` in every array (largest relative difference 0), and `compare_hsdd2_h5.py` gave
 |P/P_HS - 1| <= 7.0e-5 and |s/s_HS - 1| <= 5.4e-5 at the 48 HS(DD2) points.
+
+`hot_rmfnl_apr4/rebuild.sh` rebuilds the hot RMF-NL and APR4 tables (not used in the paper), runs their checks and compares them
+with `hot_rmfnl_apr4/published_tables/`.
 
 ## Provenance
 

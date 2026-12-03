@@ -1,0 +1,61 @@
+{
+ "name": "RMFNL_emu_S1_he_dj",
+ "version": "2-hot-envelope",
+ "model": "RMF-NL(THETA8_FID)",
+ "snapshot": {
+  "sname": "S1",
+  "mode": "trapped",
+  "s": 1.0,
+  "YLe": 0.4,
+  "YLmu": 0.0
+ },
+ "envelope": {
+  "source": "HS(DD2) hadrons + nuclei with our leptons and photons, rows of inputs/DD2_N_emu_S1_he.json (unscaled)",
+  "source_sha256": "e70dbe7a352582e03e2fc81b388b0bd5507e1349732b726bc87a36b097704048",
+  "hsdd2_h5_bz2_sha256": "b069b92ccbfb7d1bafc209055df56a1e30fb5eb1e8af1d18e4d042a9ffaf5203",
+  "nature": "common prescribed hot envelope below 0.005728 fm^-3 (in place of the crust of Baym et al. of the cold tables); first-law bridge to the core at 0.04 fm^-3"
+ },
+ "core_source": "hot_rmfnl_apr4/tables/RMFNL_emu_S1.npz",
+ "core_sha256": "40528e5e3f50152a3fd465ce3d690ec2ef9b392be1255a969d0c04f23ae71cb7",
+ "checks": {
+  "envelope_rows": 132,
+  "n_a": 0.005693309003950811,
+  "last_nuclei_node_nB_in_HSDD2": 0.15755232664999275,
+  "n_b": 0.04,
+  "bridge_rows": 2048,
+  "bridge": {
+   "form": "convex exponential, C 2.065404e-01, lam -1.213123e+02 fm^3, R 0.775546",
+   "eps_increasing": true,
+   "P_increasing": true,
+   "min_cs2": 0.0019218497937466058,
+   "max_cs2": 0.019008783870737744,
+   "causal": true
+  },
+  "model_vs_HSDD2_envelope_at_n_b": {
+   "P_core_over_P_env": 0.6782815531131581,
+   "h_core_over_h_env": 0.9984875313110554,
+   "note": "HS(DD2) at 0.04 has nuclei"
+  },
+  "gamma_at_bridge_ends": {
+   "n_a": {
+    "below": 1.3192389966746838,
+    "above": 2.371731329283665
+   },
+   "n_b": {
+    "below": 0.20389380603578064,
+    "above": 1.238532701941188
+   }
+  },
+  "increasing": true,
+  "max_cs2_below_core_acausal_onset": 0.5557429379968646,
+  "acausal_from_nB": null,
+  "max_first_law_violation_envelope_interior": 2.1820589120147282e-05,
+  "dummy_join_nB": 0.1195149676393078
+ },
+ "seconds": 0.004130363464355469,
+ "built_utc": "2026-12-03T06:52:42+00:00",
+ "sources": {
+  "build_hot_env_nl_apr.py": "e276af2f5f442fd90ca24a6adc9bbbf04fa12f4f848faededacb95e8a8f504d4"
+ },
+ "sha256": "c972e088ce9f122c5698499b41f262f47eb62a150acee37cd44d3c73994ca4cf"
+}

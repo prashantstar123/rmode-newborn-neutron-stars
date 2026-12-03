@@ -1,0 +1,42 @@
+{
+ "url": "https://compose.obspm.fr/download//3D/Hempel_SchaffnerBielich/hs_iuf_compose/with_electrons/eos.zip",
+ "bytes": 134700856,
+ "sha256": "2ceecbd919ff279a3af65ce5ba95d7b8e1dd970276cc689dcf9230c7ecb6965a",
+ "seconds": 1254.6,
+ "members": {
+  "eos.compo": {
+   "rows": 1584360,
+   "selected": 200
+  },
+  "eos.thermo": {
+   "rows": 1584360,
+   "selected": 200
+  }
+ },
+ "nodes": {
+  "i_T": [
+   43,
+   51,
+   59,
+   63,
+   68
+  ],
+  "i_nb": [
+   276,
+   280,
+   284,
+   288,
+   291,
+   295,
+   299,
+   301
+  ],
+  "i_yq": [
+   10,
+   20,
+   30,
+   40,
+   50
+  ]
+ }
+}

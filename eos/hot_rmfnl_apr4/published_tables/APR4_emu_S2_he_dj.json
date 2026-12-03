@@ -1,0 +1,61 @@
+{
+ "name": "APR4_emu_S2_he_dj",
+ "version": "2-hot-envelope",
+ "model": "APR4 (A18+dv+UIX*, APR 1998 Hamiltonian; Schneider et al. 2019 Table I)",
+ "snapshot": {
+  "sname": "S2",
+  "mode": "trapped",
+  "s": 2.0,
+  "YLe": 0.2,
+  "YLmu": 0.0
+ },
+ "envelope": {
+  "source": "HS(DD2) hadrons + nuclei with our leptons and photons, rows of inputs/DD2_N_emu_S2_he.json (unscaled)",
+  "source_sha256": "63922700ba47cfa84660d99c9acb9b96fef9e7f0f9f8bbf8719b2d5d9015cfe1",
+  "hsdd2_h5_bz2_sha256": "b069b92ccbfb7d1bafc209055df56a1e30fb5eb1e8af1d18e4d042a9ffaf5203",
+  "nature": "common prescribed hot envelope below 0.005728 fm^-3 (in place of the crust of Baym et al. of the cold tables); first-law bridge to the core at 0.04 fm^-3"
+ },
+ "core_source": "hot_rmfnl_apr4/tables/APR4_emu_S2.npz",
+ "core_sha256": "afdcec48116e5f022de35ca50ae6776d6077ec76fbfbf8913d59e72d6789d5f7",
+ "checks": {
+  "envelope_rows": 146,
+  "n_a": 0.005693309003950811,
+  "last_nuclei_node_nB_in_HSDD2": 0.15755232664999275,
+  "n_b": 0.04,
+  "bridge_rows": 2048,
+  "bridge": {
+   "form": "convex exponential, C 2.815410e-01, lam -7.245415e+01 fm^3, R 0.688527",
+   "eps_increasing": true,
+   "P_increasing": true,
+   "min_cs2": 0.005067849464883775,
+   "max_cs2": 0.011787563107808431,
+   "causal": true
+  },
+  "model_vs_HSDD2_envelope_at_n_b": {
+   "P_core_over_P_env": 0.9345774882437906,
+   "h_core_over_h_env": 1.0010261716603075,
+   "note": "HS(DD2) at 0.04 has nuclei"
+  },
+  "gamma_at_bridge_ends": {
+   "n_a": {
+    "below": 1.3433150164923875,
+    "above": 1.7403482019887557
+   },
+   "n_b": {
+    "below": 0.5900852538840898,
+    "above": 1.4382850720021207
+   }
+  },
+  "increasing": true,
+  "max_cs2_below_core_acausal_onset": 0.9982921362985167,
+  "acausal_from_nB": 0.8982648609408864,
+  "max_first_law_violation_envelope_interior": 2.001650565519597e-05,
+  "dummy_join_nB": 0.1195149676393078
+ },
+ "seconds": 0.004226207733154297,
+ "built_utc": "2026-12-03T06:52:42+00:00",
+ "sources": {
+  "build_hot_env_nl_apr.py": "e276af2f5f442fd90ca24a6adc9bbbf04fa12f4f848faededacb95e8a8f504d4"
+ },
+ "sha256": "19df4cedf3ccebc62ab6f9e3101e4ae9efd26ad151f201402513a0b952ca6966"
+}

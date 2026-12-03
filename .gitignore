@@ -9,3 +9,5 @@ eos/apr4/tables/
 eos/dd2_hot_julia/output/
 eos/dd2_hot_julia/compare/*.json
 eos/dd2_hot_julia/compare/report_tables.md
+eos/hot_rmfnl_apr4/tables/
+eos/hot_rmfnl_apr4/regression/

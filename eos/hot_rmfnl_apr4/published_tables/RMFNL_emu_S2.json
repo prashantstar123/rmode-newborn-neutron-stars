@@ -1,0 +1,66 @@
+{
+ "name": "RMFNL_emu_S2",
+ "version": "2-hot",
+ "model": "RMF-NL(THETA8_FID)",
+ "snapshot": {
+  "sname": "S2",
+  "mode": "trapped",
+  "s": 2.0,
+  "YLe": 0.2,
+  "YLmu": 0.0
+ },
+ "built_utc": "2026-12-03T06:47:55+00:00",
+ "conventions": {
+  "units": "nB fm^-3; eps, P MeV fm^-3; T, chemical potentials MeV",
+  "energy_density": "total, including rest masses, leptons, neutrinos, photons",
+  "equilibrium": "beta equilibrium with trapped neutrinos (S1, S2) or neutrino free (S3) at fixed entropy per baryon",
+  "first_law": "along the isentrope d eps/d nB = (eps + P)/nB",
+  "phase_transition": null
+ },
+ "core": {
+  "n_first": 0.04,
+  "n_last": 1.25,
+  "rows": 1501,
+  "grid": "log-uniform (+ the two coexistence rows for APR4)"
+ },
+ "crust": {
+  "source": "paper_tables/rmfnl_theta8fid_fg2r_corrected_crust.npz",
+  "source_sha256": "2d0e91b6a72a671428ef56a3fb60714c37ae67ad24960b5bdb7d03201b4c1b7a",
+  "bps_rows": 56,
+  "bridge_rows": 2048,
+  "n_bps_last": 0.005728,
+  "n_core_first": 0.04,
+  "i_bridge_start": 56,
+  "i_core_start": 2104,
+  "nature": "cold prescribed common crust + first-law bridge (as the first hot DD2 tables)",
+  "bridge_form": "convex exponential eps(nB) = e0 + mu0 x + C (exp(lam x) - 1 - lam x), C 1.692831e-01, lam -1.639799e+02 fm^3, R 0.825700"
+ },
+ "checks": {
+  "max_solver_residual": 1.176836406102666e-14,
+  "max_gibbs_vs_direct": 6.465938895416912e-13,
+  "max_first_law_violation_interior": 1.9416623975310188e-07,
+  "eps_increasing": true,
+  "P_nondecreasing": true,
+  "max_cs2": 0.552406143937898,
+  "min_cs2": 0.013048013737702225,
+  "causal": true,
+  "max_entropy_dev": 1.176836406102666e-14,
+  "acausal_from_nB": null,
+  "bridge_eps_increasing": true,
+  "bridge_P_increasing": true,
+  "bridge_min_cs2": 0.0006803624516352677,
+  "bridge_max_cs2": 0.02768187701031511,
+  "bridge_causal": true,
+  "full_table_increasing": true
+ },
+ "seconds": 14.680954217910767,
+ "sources": {
+  "hot_rmfnl.py": "ea72ebf2fa16a8ae837e3f21a6ca88d5d7018fc8974404a1b5df796933b19d6f",
+  "build_hot_nl_apr.py": "ba3b2586a61c7e400c739995dadc1452684fcbfc10af46454b273b863c572195",
+  "hot_ddrmf_sha256": "2d3def008eda0743db2905412537655c71ff4700f0913c8d2b1a8832e8439f42"
+ },
+ "sha256": {
+  ".npz": "cbd0b59f96101f4c5981124fbfcd60d3434063397bc1b16363bf5a714c519462",
+  ".dat": "54940eb7f41e7a911a674435a03ce30a859d5b53dddbe8aa4d7c3736962bce5d"
+ }
+}
