@@ -128,8 +128,30 @@ uncertainty as described in Appendix A.3.
 DD2 tables, and the eight EOS tables used for the stars of the paper. `eos/rebuild_all.sh` rebuilds the tables and compares
 them with `eos/paper_tables/`. See `eos/README.md`.
 
-`eos/hot_rmfnl_apr4/` adds finite-temperature versions of the RMF-NL and APR4 models, built and checked like the hot DD2
-tables (stages S1, S2, S3, with and without the hot envelope). They are not used in the paper. See `eos/hot_rmfnl_apr4/README.md`.
+## Hot RMF-NL and APR4 equations of state (not used in the paper)
+
+`eos/hot_rmfnl_apr4/` holds finite-temperature versions of the RMF-NL and APR4 models, built and checked like the hot DD2
+tables. Their main points:
+
+* **Same matter and stages as hot DD2.** The tables cover the stages S1, S2 and S3 of the hot stars (see Stars). Nucleons,
+  electrons and muons with their antiparticles, and photons, are present in every stage. Electron and muon neutrinos are
+  trapped in S1 and S2, with zero net muon-lepton number.
+* **RMF-NL** (`hot_rmfnl.py`): the model of Malik et al. (2023) with the couplings of the paper. At zero temperature it
+  reproduces all 12002 rows of the cold RMF-NL table of the paper to 1.9e-11 in pressure. With the FSUgold and IUFSU couplings,
+  the same code agrees with the HS(FSG) and HS(IUF) supernova tables (Hempel & Schaffner-Bielich 2010) to 4.3e-7 and 5.2e-7 in
+  pressure.
+* **APR4** (`hot_apr.py`): the A18+dv+UIX* Hamiltonian of Akmal et al. (1998), at finite temperature as in Schneider et al.
+  (2019), with the low-density phase and the neutral-pion-condensed high-density phase. The cold APR4 stars of the paper use
+  the piecewise-polytrope fit of Read et al. (2009) to it. The code agrees with the APR code of Schneider et al. to 3.2e-13 in
+  pressure at 400 points. In cold beta-stable matter the two phases coexist between 0.2048 and 0.2369 fm^-3 (Akmal et al.:
+  0.204 and 0.237).
+* **Twelve tables** (`eos/hot_rmfnl_apr4/published_tables/`): S1, S2 and S3 of each model. Each comes once with the cold BPS
+  crust of the paper's cold tables (`RMFNL_emu_S1.npz` ...) and once with the hot envelope of the hot DD2 stars
+  (`RMFNL_emu_S1_he_dj.npz` ...), in the layout of `eos/paper_tables/`. The APR4 tables keep the density jump of the phase
+  transition.
+* **Rebuildable.** `eos/hot_rmfnl_apr4/rebuild.sh` rebuilds the twelve tables, runs the checks and compares every array with
+  the published tables. On 2026-12-03 a fresh clone of this repository rebuilt all twelve, identical in every array. Details:
+  `eos/hot_rmfnl_apr4/README.md`.
 
 ## Contents
 
@@ -139,6 +161,7 @@ code/               figure and table scripts, comparison with the shipped files
 data/               mode frequencies, growth-time ratios and frequency coefficients of the 26 sequences
 figs/, tables/      the shipped figures (PDF as in the paper, PNG), their plotted data, and the printed table rows
 eos/                EOS codes and tables
+eos/hot_rmfnl_apr4/ hot RMF-NL and APR4 codes and tables (not used in the paper)
 ```
 
 ## License
